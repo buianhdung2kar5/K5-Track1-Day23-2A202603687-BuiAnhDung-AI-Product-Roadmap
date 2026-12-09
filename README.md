@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Bùi Anh Dũng
+- Mã học viên: 2A202603687
+- Lớp: Track 1
+- Sản phẩm AI: Trợ lý AI giúp trưởng nhóm dự án biến nội dung cuộc họp thành biên bản và danh sách phân công, đánh dấu việc còn thiếu người phụ trách hoặc thời hạn để trưởng nhóm rà soát và xác nhận trước khi giao.
 
 | Nhiệm vụ | File |
 |---|---|
